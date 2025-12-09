@@ -1,0 +1,14 @@
+app:
+  name: "User Service"
+  version: "1.0.0"
+
+server:
+  address: ":8080"
+
+postgres:
+  host: "127.0.0.1"       # connect to localhost since port is mapped
+  port: 5434               # mapped port
+  name: user_details
+  username: postgres
+  password: postgres
+  sslmode: disable
